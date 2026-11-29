@@ -36,3 +36,52 @@ Today's lesson was enjoyable. I understood the concepts and successfully applied
 - Independent debugging
 
 **Next lesson:** Arithmetic operators, logical operators and expressions.
+## Week 1 — Day 2: Arithmetic and Logical Operators
+
+**Date:** 29 November 2026
+
+### Topics covered
+- Arithmetic operators
+- Floor division, modulo and ceiling division
+- Exponentiation
+- Operator precedence and associativity
+- Comparison operators
+- Logical operators: and, or, not
+- Compound Boolean expressions
+- Medical image storage and memory calculations
+- Batch processing
+- Debugging and program testing
+
+### Projects completed
+
+**Guided project:** `week_01/day_02/image_storage_calculator.py`
+
+**Independent project:** `week_01/day_02/dataset_memory_analyzer.py`
+
+### Assessment
+- Independent programming score: 84/100
+- Target score: 80/100
+- Guided project: both test datasets passed.
+- Independent project: both test datasets passed after corrections.
+- Two assisted logical corrections were required.
+- Decimal memory input successfully tested.
+
+### Personal reflection
+I learned how to apply arithmetic and logical operators to medical imaging problems. I realized that I need to pay close attention to programming details, operator precedence, variable selection and measurement units.
+
+### Areas for improvement
+- Operator precedence and parentheses
+- Ceiling division
+- Comparing quantities with compatible units
+- Numerical output formatting
+- Programming efficiency
+
+### Limitations
+- Pixel area formatting still requires three decimal places.
+- Invalid inputs have not been tested.
+- Memory calculations represent raw image data, not total machine learning memory consumption.
+
+### Next session
+Week 1 — Day 3: Conditional statements (if, elif, else).
+
+**Status:** Learning session completed.
