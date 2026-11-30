@@ -85,3 +85,48 @@ I learned how to apply arithmetic and logical operators to medical imaging probl
 Week 1 — Day 3: Conditional statements (if, elif, else).
 
 **Status:** Learning session completed.
+## Week 1 — Day 3: Conditional Statements
+**Date:** 30 November 2026
+
+### Topics covered
+- `if`, `elif` and `else` statements
+- Indentation and code blocks
+- Nested conditional statements
+- Independent conditional statements
+- Numerical input validation
+- Boolean expressions and operator grouping
+- Debugging logical and structural errors
+
+### Programs developed
+- `week_01/day_03/dataset_quality_checker.py`
+- `week_01/day_03/image_resolution_analyzer.py`
+
+### Assessment
+- Active recall: 93.75%
+- Original independent programming score: 78/100
+- Target score: 80/100
+- Average programming score across Days 1–3: 85.67%
+
+### Achievements
+- Independently implemented all five mathematical calculations.
+- Correctly implemented both classification systems.
+- Successfully tested compatible and incompatible datasets in the guided project.
+- Corrected formatting errors independently during guided programming.
+- Corrected three logical and structural errors in the independent project with assistance.
+
+### Areas for improvement
+- Nested indentation and code structure.
+- Grouping Boolean expressions correctly.
+- Testing invalid inputs.
+- Programming efficiency and attention to detail.
+
+### Pending tasks
+- Complete three remaining guided project validation tests.
+- Complete three final independent project tests.
+- Complete a short independent reassessment.
+- Complete Day 3 reflection.
+
+### Next session
+Week 1 — Day 4: `for` and `while` loops, following completion of the pending Day 3 assessment.
+
+**Status:** Coding completed. Final testing and mastery reassessment pending.
