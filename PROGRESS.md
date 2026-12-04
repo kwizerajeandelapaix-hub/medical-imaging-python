@@ -129,4 +129,66 @@ Week 1 — Day 3: Conditional statements (if, elif, else).
 ### Next session
 Week 1 — Day 4: `for` and `while` loops, following completion of the pending Day 3 assessment.
 
-**Status:** Coding completed. Final testing and mastery reassessment pending.
+**Status:** Coding completed. Final testing and mastery reassessment pending.---
+
+## Week 1 – Day 4: Loops and Iteration
+**Date:** 4 December 2026
+
+### Topics Covered
+- For loops and range()
+- Loop indentation
+- Accumulators and counters
+- Conditional statements inside loops
+- While loops
+- Infinite loops
+- Input validation
+- Combining loops, conditions and calculations
+
+### Practical Exercises
+1. Printing numbers from 1 to 10
+2. Calculating the sum of numbers
+3. Counting odd numbers
+4. Countdown using a while loop
+5. Age input validation
+6. Combined number analyzer
+
+### Python Files
+- week_01/day_04/loop_practice.py
+- week_01/day_04/number_analyzer.py
+
+### Performance
+- Theory checkpoints covered: 35
+- Practical exercises completed: 6
+- Basic for loop completed independently
+- Other exercises completed with guidance
+- Improved independent implementation of input validation
+- Final independent assessment: Pending
+
+### Verified Results
+- Sum of numbers from 1 to 10: 55
+- Odd numbers between 1 and 20: 10
+- Countdown from 10 to 1
+- Successful rejection of negative and zero inputs
+- Number analyzer with input 5:
+  - Total: 15
+  - Even count: 2
+  - Average: 3.00
+
+### Areas for Improvement
+- Independent coding
+- Choosing the correct loop conditions
+- Distinguishing accumulators from counters
+- Selecting the correct variables in calculations
+- Understanding printed values versus stored values
+- Remembering the exclusive stopping value of range()
+
+### Pending Tasks for Day 5
+- Test number analyzer with inputs 1 and 10
+- Complete CT slice intensity analyzer
+- Complete independent loops assessment
+- Restore the accumulator exercise in loop_practice.py if removed
+- Begin lists and indexing
+
+### Status
+Day 4 learning session completed.
+Final assessment pending.
